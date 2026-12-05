@@ -40,10 +40,13 @@ packages:
       casks:
         - aspire
         - copilot-cli
+        - claude-code
+        - t3-code
         - devtunnel
         - gpg-suite
         - visual-studio-code
         - dotnet-sdk
+        - dotnet-sdk@10
         - github-copilot-app
         - microsoft-edge
     personal:
