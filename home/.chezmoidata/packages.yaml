@@ -104,6 +104,7 @@ packages:
         - claude-code
         - copilot-cli
         - azure-cli
+        - t3-code-cli
     personal:
       brews: []
       casks: []
