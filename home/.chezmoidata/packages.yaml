@@ -21,7 +21,6 @@ packages:
         - node
         - yarn
         - coreutils
-        - azure-cli
         - chezmoi
         - python
         - git-delta
@@ -38,6 +37,7 @@ packages:
         - uv
         - kubernetes-cli
       casks:
+        - azure-cli
         - aspire
         - copilot-cli
         - claude-code
@@ -87,7 +87,6 @@ packages:
         - node
         - yarn
         - coreutils
-        - azure-cli
         - chezmoi
         - python
         - powershell
@@ -101,7 +100,13 @@ packages:
         - docker-compose
         - docker-buildx
         - uv
+      casks:
+        - claude-code
+        - copilot-cli
+        - azure-cli
     personal:
       brews: []
+      casks: []
     work:
       brews: []
+      casks: []

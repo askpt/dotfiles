@@ -12,14 +12,23 @@ brew bundle --file=/dev/stdin <<EOF
 {{ range (.packages.linux.common.brews | sortAlpha | uniq) -}}
 brew "{{ . }}"
 {{ end -}}
+{{ range (.packages.linux.common.casks | sortAlpha | uniq) -}}
+cask "{{ . }}"
+{{ end -}}
 {{ if .personal -}}
 {{ range (.packages.linux.personal.brews | sortAlpha | uniq) -}}
 brew "{{ . }}"
+{{ end -}}
+{{ range (.packages.linux.personal.casks | sortAlpha | uniq) -}}
+cask "{{ . }}"
 {{ end -}}
 {{ end -}}
 {{ if .work -}}
 {{ range (.packages.linux.work.brews | sortAlpha | uniq) -}}
 brew "{{ . }}"
+{{ end -}}
+{{ range (.packages.linux.work.casks | sortAlpha | uniq) -}}
+cask "{{ . }}"
 {{ end -}}
 {{ end -}}
 EOF
