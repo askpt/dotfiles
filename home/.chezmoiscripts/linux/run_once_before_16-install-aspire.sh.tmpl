@@ -1,0 +1,7 @@
+{{- if (and (eq .chezmoi.os "linux") (not .codespaces)) -}}
+#!/bin/bash
+
+set -eufo pipefail
+
+curl -sSL https://aspire.dev/install.sh | bash
+{{ end -}}
