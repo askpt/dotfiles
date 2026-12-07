@@ -27,6 +27,11 @@ export PATH=$PATH:$DOTNET_ROOT:$DOTNET_ROOT/tools
 export PATH=$PATH:$HOME/.dotnet/tools
 {{ end -}}
 
+# Aspire CLI
+{{ if (and (eq .chezmoi.os "linux") (not .codespaces)) -}}
+export PATH="$HOME/.aspire/bin:$PATH"
+{{ end -}}
+
 # Python tools
 {{ if eq .chezmoi.os "darwin" -}}
 export PATH="$PATH:/usr/local/opt/python@3.9/Frameworks/Python.framework/Versions/3.9/bin"
