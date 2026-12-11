@@ -72,6 +72,7 @@ packages:
     apt:
       - zsh
       - build-essential
+      - libnss3-tools
     common:
       brews:
         - ansible

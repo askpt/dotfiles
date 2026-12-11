@@ -16,8 +16,13 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
 # .NET Tools and SDK
 {{ if eq .chezmoi.os "linux" -}}
-export DOTNET_ROOT=$HOME/.dotnet
-export PATH=$PATH:$DOTNET_ROOT:$DOTNET_ROOT/tools
+if [ -d "/home/linuxbrew/.linuxbrew/opt/dotnet/libexec" ]; then
+  export DOTNET_ROOT="/home/linuxbrew/.linuxbrew/opt/dotnet/libexec"
+  export PATH="$PATH:$DOTNET_ROOT:$HOME/.dotnet/tools"
+else
+  export DOTNET_ROOT="$HOME/.dotnet"
+  export PATH="$PATH:$DOTNET_ROOT:$DOTNET_ROOT/tools"
+fi
 {{ end -}}
 {{ if eq .chezmoi.os "darwin" -}}
 #export DOTNET_ROOT=/opt/homebrew/bin/.dotnet
@@ -30,6 +35,11 @@ export PATH=$PATH:$HOME/.dotnet/tools
 # Aspire CLI
 {{ if (and (eq .chezmoi.os "linux") (not .codespaces)) -}}
 export PATH="$HOME/.aspire/bin:$PATH"
+{{ end -}}
+
+# SSL certificates
+{{ if eq .chezmoi.os "linux" -}}
+export SSL_CERT_DIR="${SSL_CERT_DIR:-/etc/ssl/certs}:/home/linuxbrew/.linuxbrew/etc/openssl@4/certs:$HOME/.aspnet/dev-certs/trust"
 {{ end -}}
 
 # Python tools
