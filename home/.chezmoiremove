@@ -1,0 +1,3 @@
+# Retired SSH key: replaced by id_ed25519 on the homelab hosts (2026-12-12)
+.ssh/id_rsa_homelab
+.ssh/id_rsa_homelab.pub
