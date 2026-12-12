@@ -11,32 +11,32 @@ brew bundle --file=/dev/stdin <<EOF
 tap "{{ . }}"
 {{ end -}}
 {{ range (.packages.darwin.common.brews | sortAlpha | uniq) -}}
-brew "{{ . }}"
+brew "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 {{ range (.packages.darwin.common.casks | sortAlpha | uniq) -}}
-cask "{{ . }}"
+cask "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 {{ if .personal -}}
 {{ range (.packages.darwin.personal.brews | sortAlpha | uniq) -}}
-brew "{{ . }}"
+brew "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 {{ range (.packages.darwin.personal.casks | sortAlpha | uniq) -}}
-cask "{{ . }}"
+cask "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 {{ end -}}
 {{ if .work -}}
 {{ range (.packages.darwin.work.brews | sortAlpha | uniq) -}}
-brew "{{ . }}"
+brew "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 {{ range (.packages.darwin.work.casks | sortAlpha | uniq) -}}
-cask "{{ . }}"
+cask "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 {{ end -}}
 {{ range (.packages.darwin.fonts | sortAlpha | uniq) -}}
-cask "{{ . }}"
+cask "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 {{ range (.packages.darwin.drivers | sortAlpha | uniq) -}}
-cask "{{ . }}"
+cask "{{ . }}"{{ if contains "/" . }}, trusted: true{{ end }}
 {{ end -}}
 EOF
 {{ end -}}

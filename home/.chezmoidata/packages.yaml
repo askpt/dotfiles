@@ -1,7 +1,6 @@
 packages:
   darwin:
     taps:
-      - nicoverbruggen/homebrew-cask
       - azure/azd
       - microsoft/aspire
       - siderolabs/tap
@@ -9,7 +8,7 @@ packages:
       brews:
         - ansible
         - ansible-lint
-        - azd
+        - azure/azd/azd
         - bash
         - bat
         - gh
@@ -39,7 +38,7 @@ packages:
         - helm
       casks:
         - azure-cli
-        - aspire
+        - microsoft/aspire/aspire
         - copilot-cli
         - claude-code
         - t3-code
@@ -52,7 +51,7 @@ packages:
         - microsoft-edge
     personal:
       brews:
-        - talosctl
+        - siderolabs/tap/talosctl
       casks:
         - slack
         - jetbrains-toolbox
