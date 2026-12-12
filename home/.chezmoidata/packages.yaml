@@ -38,6 +38,9 @@ packages:
         - kubernetes-cli
         - helm
         - microsoft/foundrylocal/foundrylocal
+        - actionlint
+        - cmake
+        - grpc
       casks:
         - azure-cli
         - microsoft/aspire/aspire
@@ -55,6 +58,8 @@ packages:
       brews:
         - siderolabs/tap/talosctl
       casks:
+        - discord
+        - google-chrome
         - slack
         - jetbrains-toolbox
         - sf-symbols
