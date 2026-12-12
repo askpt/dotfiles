@@ -36,6 +36,7 @@ packages:
         - docker-buildx
         - uv
         - kubernetes-cli
+        - helm
       casks:
         - azure-cli
         - aspire
@@ -101,13 +102,16 @@ packages:
         - docker-compose
         - docker-buildx
         - uv
+        - kubernetes-cli
+        - helm
       casks:
         - claude-code
         - copilot-cli
         - azure-cli
         - t3-code-cli
     personal:
-      brews: []
+      brews:
+        - siderolabs/tap/talosctl
       casks: []
     work:
       brews: []
