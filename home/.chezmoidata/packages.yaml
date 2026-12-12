@@ -37,6 +37,7 @@ packages:
         - uv
         - kubernetes-cli
         - helm
+        - argocd
         - microsoft/foundrylocal/foundrylocal
         - actionlint
         - cmake
@@ -110,6 +111,7 @@ packages:
         - uv
         - kubernetes-cli
         - helm
+        - argocd
       casks:
         - claude-code
         - copilot-cli
