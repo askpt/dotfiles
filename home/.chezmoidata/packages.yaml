@@ -4,6 +4,7 @@ packages:
       - azure/azd
       - microsoft/aspire
       - siderolabs/tap
+      - microsoft/foundrylocal
     common:
       brews:
         - ansible
@@ -36,6 +37,7 @@ packages:
         - uv
         - kubernetes-cli
         - helm
+        - microsoft/foundrylocal/foundrylocal
       casks:
         - azure-cli
         - microsoft/aspire/aspire
