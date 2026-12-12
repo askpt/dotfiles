@@ -118,7 +118,9 @@ packages:
     personal:
       brews:
         - siderolabs/tap/talosctl
-      casks: []
+      casks:
+        - antigravity-cli
+        - codex
     work:
       brews: []
       casks: []
