@@ -1,0 +1,6 @@
+{{- /* ~/.ssh/config only has content for work machines and Codespaces.
+       Elsewhere the template renders empty, and chezmoi would delete the
+       existing hand-maintained file, so leave it unmanaged. */ -}}
+{{- if and (not .codespaces) (not .work) }}
+.ssh/config
+{{- end }}
