@@ -19,6 +19,7 @@ packages:
         - k6
         - grep
         - node
+        - pnpm
         - yarn
         - coreutils
         - chezmoi
@@ -94,6 +95,7 @@ packages:
         - gcc
         - grep
         - node
+        - pnpm
         - yarn
         - coreutils
         - chezmoi
