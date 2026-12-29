@@ -21,6 +21,7 @@ packages:
         - node
         - pnpm
         - yarn
+        - apm
         - coreutils
         - chezmoi
         - python
@@ -97,6 +98,7 @@ packages:
         - node
         - pnpm
         - yarn
+        - apm
         - coreutils
         - chezmoi
         - python
